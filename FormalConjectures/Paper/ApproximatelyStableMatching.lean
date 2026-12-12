@@ -30,6 +30,12 @@ public import FormalConjecturesUtil
 For complete strict preferences on $N$ agents, let $K(N)$ be the least positive rank-improvement
 threshold that guarantees a stable matching for every profile. A pair blocks at threshold $k$
 when both agents gain at least $k$ positions. Singles have rank $N$.
+
+A [standalone Lean 4 formalization](https://github.com/yingchen066/stable-roommates-threshold-lean/tree/3b53bea0e6a3e168e3a70a10c9e5078db876f13e/roommates-foundations-palomar)
+proves monotonicity of $K$, the existence consequence $K(N) \le \lceil N/2 \rceil$ for
+$N \ge 1$ of [FM25, Theorem 1], and the small-market values
+$K(0)=1$, $K(3)=K(4)=2$, and $K(5)=K(6)=3$. It also formalizes a general existence bound
+for finite acceptability graphs and an explicit five-agent lower-bound witness.
 -/
 
 @[expose] public section
